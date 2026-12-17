@@ -60,6 +60,7 @@ solve dsa que. in leetcode
 | [0014-longest-common-prefix](https://github.com/Disha-Ravaliya/DSA/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Disha-Ravaliya/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/Disha-Ravaliya/DSA/tree/master/0038-count-and-say) |
+| [0044-wildcard-matching](https://github.com/Disha-Ravaliya/DSA/tree/master/0044-wildcard-matching) |
 | [0058-length-of-last-word](https://github.com/Disha-Ravaliya/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Disha-Ravaliya/DSA/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Disha-Ravaliya/DSA/tree/master/0076-minimum-window-substring) |
@@ -268,6 +269,7 @@ solve dsa que. in leetcode
 ## Recursion
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Disha-Ravaliya/DSA/tree/master/0044-wildcard-matching) |
 | [0234-palindrome-linked-list](https://github.com/Disha-Ravaliya/DSA/tree/master/0234-palindrome-linked-list) |
 | [0486-predict-the-winner](https://github.com/Disha-Ravaliya/DSA/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Disha-Ravaliya/DSA/tree/master/0509-fibonacci-number) |
@@ -313,6 +315,7 @@ solve dsa que. in leetcode
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Disha-Ravaliya/DSA/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/Disha-Ravaliya/DSA/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Disha-Ravaliya/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Disha-Ravaliya/DSA/tree/master/0118-pascals-triangle) |
@@ -375,6 +378,7 @@ solve dsa que. in leetcode
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Disha-Ravaliya/DSA/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/Disha-Ravaliya/DSA/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Disha-Ravaliya/DSA/tree/master/0134-gas-station) |
 | [0605-can-place-flowers](https://github.com/Disha-Ravaliya/DSA/tree/master/0605-can-place-flowers) |
