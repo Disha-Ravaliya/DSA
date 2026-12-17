@@ -57,6 +57,7 @@ solve dsa que. in leetcode
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Disha-Ravaliya/DSA/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/Disha-Ravaliya/DSA/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Disha-Ravaliya/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/Disha-Ravaliya/DSA/tree/master/0038-count-and-say) |
@@ -269,6 +270,7 @@ solve dsa que. in leetcode
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Disha-Ravaliya/DSA/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/Disha-Ravaliya/DSA/tree/master/0044-wildcard-matching) |
 | [0234-palindrome-linked-list](https://github.com/Disha-Ravaliya/DSA/tree/master/0234-palindrome-linked-list) |
 | [0486-predict-the-winner](https://github.com/Disha-Ravaliya/DSA/tree/master/0486-predict-the-winner) |
@@ -315,6 +317,7 @@ solve dsa que. in leetcode
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Disha-Ravaliya/DSA/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/Disha-Ravaliya/DSA/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/Disha-Ravaliya/DSA/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Disha-Ravaliya/DSA/tree/master/0070-climbing-stairs) |
